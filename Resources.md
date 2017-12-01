@@ -1,0 +1,17 @@
+This page is jumping off point for inventorying what resources are available which TruthGoggles™ and an ongoing collection of fact checking, epistemology, research and data resources.
+
+## Data
+
+* [Nuzzel's full directory of links in their database](http://nuzzel.com/directory/feeds)
+
+## Fact Checking
+
+* [ClaimBuster](http://idir-server2.uta.edu/claimbuster/)
+* [Factcheck.org](http://www.factcheck.org/)
+* [Share the Facts](http://www.sharethefacts.org/)
+* 
+
+## People interested in these topics
+
+* Craig Silverman at Buzzfeed
+* Bill Adair & Mark Stencel
