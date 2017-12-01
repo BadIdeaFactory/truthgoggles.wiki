@@ -9,7 +9,9 @@ This page is jumping off point for inventorying what resources are available whi
 * [ClaimBuster](http://idir-server2.uta.edu/claimbuster/)
 * [Factcheck.org](http://www.factcheck.org/)
 * [Share the Facts](http://www.sharethefacts.org/)
-* 
+* [Politifact](http://www.politifact.com/)
+* [Snopes](https://www.snopes.com/)
+* [WaPo Fact Checker](https://www.washingtonpost.com/news/fact-checker/)
 
 ## People interested in these topics
 
