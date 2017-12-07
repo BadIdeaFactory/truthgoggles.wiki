@@ -17,3 +17,8 @@ This page is jumping off point for inventorying what resources are available whi
 
 * Craig Silverman at Buzzfeed
 * Bill Adair & Mark Stencel
+
+## Critical Ability
+* [Full Fact](https://fullfact.org/) - [What is automated fact checking](https://fullfact.org/blog/2017/feb/what-automated-factchecking-and-how-will-it-work/)
+* [FirstDraft](https://firstdraftnews.com/project/crosscheck/)
+* 
