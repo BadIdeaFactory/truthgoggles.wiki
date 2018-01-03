@@ -1,0 +1,1 @@
+This is a list of conclusions and guiding principles taken away from [our list of research to read](https://github.com/BadIdeaFactory/truthgoggles/wiki/Resources)
