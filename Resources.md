@@ -48,3 +48,4 @@ Evidence from the consumption of fake news during the
 ## Ways to Approach
 * [Guardian Article: Which works better: climate fear, or climate hope? Well, it's complicated](https://www.theguardian.com/commentisfree/2018/jan/04/climate-fear-or-hope-change-debate)
 * Surrealist (Brown M&M?)
+* Slowing down sharing to increase thoughtfulness (slow internet movement)
