@@ -20,7 +20,7 @@ This page is jumping off point for inventorying what resources are available whi
 * [Check by Meedan](https://meedan.com/en/check/)
 * [Full Fact](https://fullfact.org/)
 * [Reporter's Lab List of Fact-Checking App](https://reporterslab.org/fact-checking-apps-politifact-washington-post/)
-
+* [Related Fact Checks](http://relatedfactchecks.org/)
 
 ## People interested in these topics
 
