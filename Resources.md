@@ -3,8 +3,11 @@ This page is jumping off point for inventorying what resources are available whi
 ## Data
 
 * [Nuzzel's full directory of links in their database](http://nuzzel.com/directory/feeds)
+* [Sam Hagen's Open sources](https://github.com/BigMcLargeHuge/opensources/blob/master/sources/sources.csv)
 
-## Fact Checking
+
+
+## Fact Checking Websites
 
 * [ClaimBuster](http://idir-server2.uta.edu/claimbuster/)
 * [Factcheck.org](http://www.factcheck.org/)
@@ -12,6 +15,12 @@ This page is jumping off point for inventorying what resources are available whi
 * [Politifact](http://www.politifact.com/)
 * [Snopes](https://www.snopes.com/)
 * [WaPo Fact Checker](https://www.washingtonpost.com/news/fact-checker/)
+* [Second Opinion](https://second-opinion.glitch.digital)
+* [First Draft News](https://firstdraftnews.com/)
+* [Check by Meedan](https://meedan.com/en/check/)
+* [Full Fact](https://fullfact.org/)
+* [Reporter's Lab List of Fact-Checking App](https://reporterslab.org/fact-checking-apps-politifact-washington-post/)
+
 
 ## People interested in these topics
 
@@ -21,4 +30,21 @@ This page is jumping off point for inventorying what resources are available whi
 ## Critical Ability
 * [Full Fact](https://fullfact.org/) - [What is automated fact checking](https://fullfact.org/blog/2017/feb/what-automated-factchecking-and-how-will-it-work/)
 * [FirstDraft](https://firstdraftnews.com/project/crosscheck/)
-* 
+
+## Documents
+* [Selective Exposure to Misinformation:
+Evidence from the consumption of fake news during the
+2016 U.S. presidential campaign](http://www.dartmouth.edu/~nyhan/fake-news-2016.pdf)
+* [First Draft New's Misinformation Reading List](https://firstdraftnews.com/misinformation-reading-list/)
+* [A Field Guide to "Fake News" and other Information Disorders](https://fakenews.publicdatalab.org/)
+* [Can Public Diplomacy Survive the Internet?  Bots, Echochambers and Disinformation](https://www.state.gov/documents/organization/271028.pdf)
+* [Journalism, Media, and Technology Trends and Predictions 2018](http://reutersinstitute.politics.ox.ac.uk/sites/default/files/2018-01/Journalism%2C%20Media%20and%20Technology%20Trends%20and%20Predictions%202018%20Newman.pdf)
+
+## Other
+* [GOBO](https://gobo.social/)
+* [Index to Creationist Claims](http://www.talkorigins.org/indexcc/list.html)
+* [Fifth Annual Global Fact-Checking Summit](https://www.poynter.org/news/fifth-global-fact-checking-summit-will-be-held-rome-june-2018)
+
+## Ways to Approach
+* [Guardian Article: Which works better: climate fear, or climate hope? Well, it's complicated](https://www.theguardian.com/commentisfree/2018/jan/04/climate-fear-or-hope-change-debate)
+* Surrealist (Brown M&M?)
