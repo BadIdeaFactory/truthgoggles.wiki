@@ -2,7 +2,7 @@
 
 Have an idea for interfaces / interventions that might help partisan readers thoughtfully engage with information that challenges their world view?  Post it here.
 
-## Modifying Language
+## 1) Modifying Language
 ### Hypothesis
 Language (words and speech patterns) can signal "tribe" or trigger heightened emotional responses (negative or positive) in a reader, making them less thoughtful when consuming credible information.
 
@@ -25,3 +25,28 @@ American examples: "Guns" vs "Firearms"; "Illegal" vs "Undocumented"
 
 ### Associated Research
 {Public health research around the impact of language?}
+
+
+## 2) Mindful Rejection, and Respectful Followup
+### Hypothesis
+Asking readers to be thoughtful about what content they do and do not agree on a page with will allow the system to identify gaps of interpretation.
+
+Respectfully following up on those gaps will give the reader an opportunity to reflect on the merit of their rejections.
+
+### Proposed intervention
+Ask the reader to 
+
+### Concierge MVP
+
+1. Select a controversial fact check or news article and ask readers to highlight things that trigger an emotional response / skepticism / gut acceptance.
+2. Research the highlighted phrases and write a followup article for the reader.
+
+### Engineered MVP
+
+1. UI intervention that will prompt users to highlight as they read
+2. Collection of highlighted phrases are compiled for a user
+3. Commonly highlighted phrases get a written-by-staff followup
+
+### Associated Research
+{Mindfulness?}
+
