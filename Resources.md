@@ -49,3 +49,27 @@ Evidence from the consumption of fake news during the
 * [Guardian Article: Which works better: climate fear, or climate hope? Well, it's complicated](https://www.theguardian.com/commentisfree/2018/jan/04/climate-fear-or-hope-change-debate)
 * Surrealist (Brown M&M?)
 * Slowing down sharing to increase thoughtfulness (slow internet movement)
+
+---
+**_Need to be sorted properly:_**
+
+
+[Verification Handbook](http://verificationhandbook.com/)
+> A guide to verifying digital content for emergency coverage.
+
+>Authored by leading journalists from the BBC, Storyful, ABC, Digital First Media and other verification experts, the Verification Handbook is a groundbreaking new resource for journalists and aid providers. It provides the tools, techniques and step-by-step guidelines for how to deal with user-generated content (UGC) during emergencies.
+
+
+[ClaimReview Schema](https://schema.org/ClaimReview)
+
+Conferences, Groups, and Gatherings:
+[Misinfocon](https://misinfocon.com/)
+
+
+CUNY Graduate School of Journalism's [Fact Checking, Verification & Fake News LibGuide](http://researchguides.journalism.cuny.edu/c.php?g=547454&p=3756526)
+
+Guides For Readers/Consumers:
+[Polynet "6 tips to debunk fake news stories by yourself"](https://www.poynter.org/news/6-tips-debunk-fake-news-stories-yourself)
+
+Free Course:
+[Fact-Checking: How to Improve Your Skills in Accountability Journalism](http://www.newsu.org/courses/fact-checking?utm_source=cross_promo&utm_medium=web&utm_campaign=CBC)
