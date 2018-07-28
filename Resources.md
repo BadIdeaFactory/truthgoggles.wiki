@@ -73,3 +73,11 @@ Guides For Readers/Consumers:
 
 Free Course:
 [Fact-Checking: How to Improve Your Skills in Accountability Journalism](http://www.newsu.org/courses/fact-checking?utm_source=cross_promo&utm_medium=web&utm_campaign=CBC)
+
+Study on Partisan Language Usage:
+[Measuring Polarization in High-Dimensional Data: Method and Application to Congressional Speech](http://web.stanford.edu/~gentzkow/research/politext.pdf)
+> The results reveal that partisanship is far greater in recent years than
+in the past, and that it increased sharply in the early 1990s after remaining low and relatively
+constant over the preceding century
+
+What if fact checks are too partisan?  How do we remove partisanship from fact checks?
