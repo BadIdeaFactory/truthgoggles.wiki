@@ -79,5 +79,11 @@ Study on Partisan Language Usage:
 > The results reveal that partisanship is far greater in recent years than
 in the past, and that it increased sharply in the early 1990s after remaining low and relatively
 constant over the preceding century
+> What if fact checks are too partisan?  How do we remove partisanship from fact checks?
 
-What if fact checks are too partisan?  How do we remove partisanship from fact checks?
+[The Mind Versus the Body in Political (and Nonpolitical) Discourse: Linguistic Evidence for an Ideological Signature in U.S. Politics](http://journals.sagepub.com/doi/pdf/10.1177/0261927X16668376)
+
+[How Your Speech Reveals Your Political Leanings](https://www.psychologistworld.com/cognitive/language-politics-conservativism)
+
+[Measuring Group Differences in High-Dimensional Choices:
+Method and Application to Congressional Speech](https://www.brown.edu/Research/Shapiro/pdfs/politext.pdf)
